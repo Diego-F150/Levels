@@ -1,0 +1,7 @@
+{
+  "recruits": [
+    {"id":"r1","name":"Jaylen Knox","position":"WR","stars":5,"hometown":"Houston, TX","commitment":"Texas","nil_projection":1.2},
+    {"id":"r2","name":"Mason Bell","position":"DL","stars":4,"hometown":"Atlanta, GA","commitment":"Georgia","nil_projection":0.8},
+    {"id":"r3","name":"Eli Stone","position":"QB","stars":4,"hometown":"Cleveland, OH","commitment":"Ohio State","nil_projection":0.9}
+  ]
+}

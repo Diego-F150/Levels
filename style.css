@@ -1,0 +1,153 @@
+:root {
+  --bg: #0f1021;
+  --panel: #1b1d3a;
+  --panel-border: #5256a7;
+  --text: #f0f4ff;
+  --accent: #f8e16c;
+  --danger: #ff6868;
+  --ok: #74ff9f;
+  --field-dark: #176f2a;
+  --field-light: #228b3d;
+  --yard-line: #c7f4d0;
+}
+
+* {
+  box-sizing: border-box;
+  image-rendering: pixelated;
+}
+
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  background: linear-gradient(#0a0b14, #131636);
+  color: var(--text);
+}
+
+#app {
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.topbar h1 {
+  margin: 0;
+  color: var(--accent);
+  text-shadow: 2px 2px #000;
+  font-size: 26px;
+}
+
+.top-actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  font: inherit;
+  color: var(--text);
+  background: #313a89;
+  border: 2px solid #8995ff;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4551be;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 280px minmax(400px, 1fr) 320px;
+  gap: 10px;
+}
+
+.panel {
+  border: 2px solid var(--panel-border);
+  background: var(--panel);
+  padding: 8px;
+  min-height: 540px;
+}
+
+.field-wrap {
+  border: 4px solid #4e5300;
+  background: #212;
+  box-shadow: 0 0 20px #000 inset;
+}
+
+#gameCanvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #123;
+}
+
+.menu-group h2,
+.hud-group h2,
+.log-group h2 {
+  margin: 8px 0;
+  color: var(--accent);
+  font-size: 18px;
+}
+
+.card {
+  border: 2px solid #7285ff;
+  background: #222a64;
+  margin-bottom: 8px;
+  padding: 6px;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+.small {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.play-btn,
+.action-btn {
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.log {
+  border-top: 1px solid #5b65c0;
+  margin-top: 10px;
+  padding-top: 8px;
+  max-height: 410px;
+  overflow: auto;
+  font-size: 13px;
+}
+
+.log-entry {
+  margin-bottom: 6px;
+  border-bottom: 1px dotted #4d5292;
+  padding-bottom: 4px;
+}
+
+.good {
+  color: var(--ok);
+}
+
+.bad {
+  color: var(--danger);
+}
+
+@media (max-width: 1300px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: auto;
+  }
+}

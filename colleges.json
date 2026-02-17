@@ -1,0 +1,10 @@
+{
+  "colleges": [
+    {"id":"ucla","name":"UCLA","conference":"Big Ten","market_size":8,"prestige":86,"coach":"DeShaun Foster","rivals":["USC"]},
+    {"id":"cal","name":"California","conference":"ACC","market_size":7,"prestige":78,"coach":"Justin Wilcox","rivals":["Stanford"]},
+    {"id":"texas","name":"Texas","conference":"SEC","market_size":10,"prestige":95,"coach":"Steve Sarkisian","rivals":["Oklahoma","Texas A&M"]},
+    {"id":"georgia","name":"Georgia","conference":"SEC","market_size":9,"prestige":96,"coach":"Kirby Smart","rivals":["Florida","Auburn"]},
+    {"id":"ohio-state","name":"Ohio State","conference":"Big Ten","market_size":9,"prestige":95,"coach":"Ryan Day","rivals":["Michigan"]},
+    {"id":"michigan","name":"Michigan","conference":"Big Ten","market_size":9,"prestige":94,"coach":"Sherrone Moore","rivals":["Ohio State"]}
+  ]
+}

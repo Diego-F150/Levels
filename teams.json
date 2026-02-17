@@ -1,0 +1,43 @@
+{
+  "teams": [
+    {"name":"Bills","city":"Buffalo","conference":"AFC","division":"East","offense":84,"defense":81,"overall":83,"cap":255,"colors":["#00338D","#C60C30"]},
+    {"name":"Dolphins","city":"Miami","conference":"AFC","division":"East","offense":82,"defense":74,"overall":78,"cap":248,"colors":["#008E97","#FC4C02"]},
+    {"name":"Patriots","city":"New England","conference":"AFC","division":"East","offense":71,"defense":75,"overall":73,"cap":242,"colors":["#002244","#C60C30"]},
+    {"name":"Jets","city":"New York","conference":"AFC","division":"East","offense":74,"defense":77,"overall":75,"cap":246,"colors":["#125740","#FFFFFF"]},
+
+    {"name":"Ravens","city":"Baltimore","conference":"AFC","division":"North","offense":86,"defense":84,"overall":85,"cap":252,"colors":["#241773","#9E7C0C"]},
+    {"name":"Bengals","city":"Cincinnati","conference":"AFC","division":"North","offense":83,"defense":76,"overall":79,"cap":249,"colors":["#FB4F14","#000000"]},
+    {"name":"Browns","city":"Cleveland","conference":"AFC","division":"North","offense":76,"defense":78,"overall":77,"cap":245,"colors":["#311D00","#FF3C00"]},
+    {"name":"Steelers","city":"Pittsburgh","conference":"AFC","division":"North","offense":73,"defense":82,"overall":77,"cap":247,"colors":["#101820","#FFB612"]},
+
+    {"name":"Texans","city":"Houston","conference":"AFC","division":"South","offense":80,"defense":73,"overall":76,"cap":250,"colors":["#03202F","#A71930"]},
+    {"name":"Colts","city":"Indianapolis","conference":"AFC","division":"South","offense":75,"defense":72,"overall":73,"cap":243,"colors":["#002C5F","#A2AAAD"]},
+    {"name":"Jaguars","city":"Jacksonville","conference":"AFC","division":"South","offense":77,"defense":74,"overall":75,"cap":244,"colors":["#006778","#9F792C"]},
+    {"name":"Titans","city":"Tennessee","conference":"AFC","division":"South","offense":70,"defense":72,"overall":71,"cap":241,"colors":["#0C2340","#4B92DB"]},
+
+    {"name":"Chiefs","city":"Kansas City","conference":"AFC","division":"West","offense":90,"defense":78,"overall":84,"cap":254,"colors":["#E31837","#FFB81C"]},
+    {"name":"Raiders","city":"Las Vegas","conference":"AFC","division":"West","offense":72,"defense":70,"overall":71,"cap":240,"colors":["#000000","#A5ACAF"]},
+    {"name":"Chargers","city":"Los Angeles","conference":"AFC","division":"West","offense":79,"defense":71,"overall":75,"cap":246,"colors":["#0080C6","#FFC20E"]},
+    {"name":"Broncos","city":"Denver","conference":"AFC","division":"West","offense":71,"defense":76,"overall":73,"cap":245,"colors":["#002244","#FB4F14"]},
+
+    {"name":"Cowboys","city":"Dallas","conference":"NFC","division":"East","offense":83,"defense":82,"overall":82,"cap":253,"colors":["#003594","#869397"]},
+    {"name":"Eagles","city":"Philadelphia","conference":"NFC","division":"East","offense":87,"defense":83,"overall":85,"cap":255,"colors":["#004C54","#A5ACAF"]},
+    {"name":"Giants","city":"New York","conference":"NFC","division":"East","offense":69,"defense":73,"overall":71,"cap":242,"colors":["#0B2265","#A71930"]},
+    {"name":"Commanders","city":"Washington","conference":"NFC","division":"East","offense":72,"defense":71,"overall":71,"cap":241,"colors":["#5A1414","#FFB612"]},
+
+    {"name":"Lions","city":"Detroit","conference":"NFC","division":"North","offense":85,"defense":76,"overall":81,"cap":252,"colors":["#0076B6","#B0B7BC"]},
+    {"name":"Packers","city":"Green Bay","conference":"NFC","division":"North","offense":80,"defense":77,"overall":79,"cap":248,"colors":["#203731","#FFB612"]},
+    {"name":"Bears","city":"Chicago","conference":"NFC","division":"North","offense":74,"defense":73,"overall":73,"cap":244,"colors":["#0B162A","#C83803"]},
+    {"name":"Vikings","city":"Minnesota","conference":"NFC","division":"North","offense":81,"defense":74,"overall":77,"cap":247,"colors":["#4F2683","#FFC62F"]},
+
+    {"name":"Falcons","city":"Atlanta","conference":"NFC","division":"South","offense":75,"defense":72,"overall":73,"cap":243,"colors":["#A71930","#000000"]},
+    {"name":"Saints","city":"New Orleans","conference":"NFC","division":"South","offense":73,"defense":74,"overall":73,"cap":242,"colors":["#D3BC8D","#101820"]},
+    {"name":"Buccaneers","city":"Tampa Bay","conference":"NFC","division":"South","offense":78,"defense":79,"overall":78,"cap":249,"colors":["#D50A0A","#34302B"]},
+    {"name":"Panthers","city":"Carolina","conference":"NFC","division":"South","offense":68,"defense":70,"overall":69,"cap":239,"colors":["#0085CA","#101820"]},
+
+    {"name":"49ers","city":"San Francisco","conference":"NFC","division":"West","offense":88,"defense":85,"overall":86,"cap":255,"colors":["#AA0000","#B3995D"]},
+    {"name":"Rams","city":"Los Angeles","conference":"NFC","division":"West","offense":79,"defense":74,"overall":77,"cap":246,"colors":["#003594","#FFA300"]},
+    {"name":"Seahawks","city":"Seattle","conference":"NFC","division":"West","offense":77,"defense":72,"overall":74,"cap":245,"colors":["#002244","#69BE28"]},
+    {"name":"Cardinals","city":"Arizona","conference":"NFC","division":"West","offense":70,"defense":68,"overall":69,"cap":239,"colors":["#97233F","#000000"]}
+  ]
+}
