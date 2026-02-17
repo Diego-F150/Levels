@@ -1,0 +1,6 @@
+{
+  "portalPlayers": [
+    {"id":"tp1","name":"Noah Carter","from":"Michigan","position":"WR","overall":82,"eligibility":"2 years","asking_NIL":1.1,"reason":"playing_time"},
+    {"id":"tp2","name":"Ty Grant","from":"UCLA","position":"RB","overall":79,"eligibility":"3 years","asking_NIL":0.6,"reason":"scheme_fit"}
+  ]
+}

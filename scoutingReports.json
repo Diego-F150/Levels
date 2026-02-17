@@ -1,0 +1,7 @@
+{
+  "reports": [
+    {"playerId":1001,"film_grade":91,"combine":{"forty":4.72,"bench":17,"vertical":34},"pro_day_boost":2,"scheme_fits":["Spread","West Coast"],"bust_probability":0.18,"character_flag":false,"injury_flag":false,"sleeper":false},
+    {"playerId":1002,"film_grade":84,"combine":{"forty":4.81,"bench":16,"vertical":31},"pro_day_boost":1,"scheme_fits":["West Coast"],"bust_probability":0.24,"character_flag":false,"injury_flag":false,"sleeper":true},
+    {"playerId":1005,"film_grade":89,"combine":{"forty":4.76,"bench":15,"vertical":33},"pro_day_boost":3,"scheme_fits":["Air Raid","Spread"],"bust_probability":0.31,"character_flag":true,"injury_flag":false,"sleeper":false}
+  ]
+}

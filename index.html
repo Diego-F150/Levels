@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Football Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>Retro Football Manager</h1>
+      <div class="top-actions">
+        <button id="soundToggle">🔊 Music On</button>
+        <button id="resetSave">Reset Save</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel panel-left">
+        <div id="menuPanel" class="menu-group"></div>
+        <div id="hudPanel" class="hud-group"></div>
+      </section>
+
+      <section class="field-wrap">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Retro football game field"></canvas>
+      </section>
+
+      <section class="panel panel-right">
+        <div id="managePanel" class="menu-group"></div>
+        <div id="logPanel" class="log-group"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
